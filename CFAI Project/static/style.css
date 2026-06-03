@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+h1{
+    color:#333;
+}
+
+#board{
+    width:300px;
+    margin:20px auto;
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+}
+
+.cell{
+    width:100px;
+    height:100px;
+    border:2px solid black;
+    font-size:40px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    background:white;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+}
